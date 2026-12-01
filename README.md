@@ -1,4 +1,4 @@
-# Hi, I'm Stefan 👋
+# Hi, I'm Stefan
 
 I study Software Engineering and Information Technologies at the Faculty of Technical Sciences, University of Novi Sad.
 
